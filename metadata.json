@@ -1,0 +1,8 @@
+{
+  "name": "AMD-Powered Deepfake Detection AI",
+  "description": "A high-performance deepfake detection platform featuring multi-modal analysis (Image, Video, Audio) with simulated AMD hardware acceleration and Gemini-driven forensic reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
