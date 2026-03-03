@@ -1,20 +1,77 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+Deepfake Detector Web App
 
-# Run and deploy your AI Studio app
+A modern AI-powered web application that detects deepfake content using Google's Gemini AI model. Built with React, TypeScript, and Vite for high performance and scalability.
 
-This contains everything you need to run your app locally.
+📌 Overview
 
-View your app in AI Studio: https://ai.studio/apps/drive/1qi24mqXsPZ1nSqiXp7hseVXCMBByfB8L
+The Deepfake Detector is a web-based application that allows users to analyze media content and determine whether it is potentially AI-generated or manipulated.
 
-## Run Locally
+The system integrates with Google's Gemini AI API to evaluate uploaded content and provide intelligent analysis results.
 
-**Prerequisites:**  Node.js
+This project demonstrates frontend engineering, API integration, and AI-powered content verification.
 
+🛠️ Tech Stack
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Frontend: React
+
+Language: TypeScript
+
+Build Tool: Vite
+
+AI Integration: Google Gemini API
+
+Architecture: Component-based design
+
+Version Control: Git & GitHub
+
+⚙️ Features
+
+✔ Upload media content for analysis
+
+✔ AI-powered deepfake detection
+
+✔ Clean and responsive UI
+
+✔ Modular and scalable architecture
+
+✔ Type-safe development using TypeScript
+
+🧠 How It Works
+
+User uploads content.
+
+The application sends data to the Gemini API via gemini.ts.
+
+The AI model analyzes the content.
+
+The system displays detection results and insights.
+
+▶️ Installation & Setup
+git clone https://github.com/yourusername/deepfake-detector.git
+cd deepfake-detector
+npm install
+npm run dev
+
+The application will run locally using Vite's development server.
+
+🚀 Future Improvements
+
+Add drag-and-drop upload feature
+
+Add real-time camera analysis
+
+Deploy to cloud (Vercel / Netlify)
+
+Improve UI animations and feedback
+
+Add detection confidence percentage
+
+🎯 Learning Outcomes
+
+API integration with generative AI models
+
+React + TypeScript project structuring
+
+Secure handling of API keys
+
+Building AI-powered frontend applications
