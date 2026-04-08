@@ -1,0 +1,12 @@
+//Public GitHub repository containing your //environment coderequirements.txt
+inference.py in the project root
+README
+Demo script
+A deployed Hugging Face Spaces URL showing your working demo
+Also make sure:
+
+API_BASE_URL has a default value
+MODEL_NAME has a default value
+HF_TOKEN is read and validated
+Your solution uses the OpenAI Python client
+Your output follows the required format, if applicable
